@@ -1,0 +1,126 @@
+<html>
+<head>
+<title></title>
+<style>
+body{
+    
+    justify-content:center;
+    }
+	
+.kira{
+	font-family:cursive;
+	font-size:2.5rem;   
+	display: flex;
+	margin-left:20px;
+	justify-content:center;
+     }
+	 
+.login{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  border:1px solid black;
+  border-radius:2rem;
+  box-shadow:0 0 10px black;
+  height:25rem;
+  width:27rem;
+  margin-left:34rem;
+       }
+	   
+.loogin{
+     font-size:2.5rem;
+	 }
+	 
+.form{
+
+ margin-top:2rem;
+
+      }
+	  
+#username{ 
+   width:20rem;
+   height:2rem;
+   border:1px solid black;
+   border-radius:6px;
+   }
+   
+#password{ 
+   width:20rem;
+   height:2rem;
+   border:1px solid black;
+   border-radius:6px;
+   }
+.Forgot{
+   color:blue;
+   text-decoration:none;
+   }
+a{
+text-decoration:none;
+}   
+
+   
+.log{
+   width:20rem;
+   height:2rem;
+   border:1px solid blue;
+   border-radius:15px;
+   background-color:black;
+   color :white;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   
+}
+.newacc{
+height:2rem;
+width:20rem;
+color:black;
+border:2px solid black;
+border-radius:19px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+</style>
+</head>
+<body>
+<h3 class="kira">kira</h3>
+<div class="login">
+<form class="form">
+<pre><h1 class="loogin">Log in</h1></pre><br><br>
+<input type="email" class="name" placeholder="enter your username or e-mail" id="username"><br><br>
+<input type="password"  placeholder="enter your password" id="password">
+<a href="forgot.html"><p class="Forgot">Forgot password?</p></a>
+<div class="log" onclick="func()"> login
+</div>
+<br><br>
+<a href="CreateNewAccount.html"><div class="newacc">
+Create New account
+</div>
+</a>
+</form>
+</div>
+</div>
+</table>
+<script>
+function func()
+{
+var email=document.getElementById("username").value;
+var pass=document.getElementById('password').value;
+if(email =="mayankjain1016@gmail.com" && pass =="mayankjain")
+
+{
+window.location.assign("kira.html")
+
+}
+else{
+alert("invalid password please try again")
+
+}
+
+}
+
+</script>
+</body>
+</html>

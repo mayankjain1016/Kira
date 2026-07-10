@@ -1,0 +1,446 @@
+<html>
+<head><title> Online shoping site in india</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="kirastyling.css">
+</head>
+<style>
+    *{
+	padding:0;
+     margin: 0;
+     font-family:Arial;
+     border: border-box;
+ }
+.navbar{
+         height: 60px;
+         background-color: #0f1111;
+         color: white;
+		 display: flex;
+		 align-items:center;     		
+
+        }
+.fa-solid{
+		   font-size:1.7rem;
+		   margin-left:7px;
+	     }
+.icon1{
+	width:30px;
+}
+h3{
+	font-family:cursive;
+	font-size:1.7rem;   
+	display: flex;
+	margin-left:20px;
+  }
+  .border:hover{
+	  border:0.5px solid black;
+  }
+ .search-input{
+		width:500px;
+		height:1.9rem;
+		font-size:1rem;
+		border:none;
+		display:flex;
+	             }
+
+.nav-search {
+        display:flex;
+		background-color:rgb(28,208,214);
+		width:500px;
+		height:40px;
+		border-radius:4px;
+		margin-left:22rem;	
+}
+
+  .icon2{
+	width:3rem;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	font-size:1.4rem;
+				  }
+.search-input{
+		width:500px;
+		height:40px;
+		font-size:1rem;
+		border:none;
+		    }
+.nav-search:hover {
+	border:solid 2px rgb(28,208,214);
+}	
+.icon3{
+	width:15px;
+	display:flex;
+	margin-left:25rem;
+}
+.icon4{
+	display:flex;
+	margin-left:5rem;
+	
+}
+.fa-solid{
+	color:white;
+}
+.chose{
+	
+    height:40px;
+	background-color:#222f3d;
+	display:flex;
+	color:white;
+	align-items:center;
+	justify-content:space-evenly;
+}
+a{
+	color:white;
+}
+.slider{
+	background-image:url("books.jpg");
+	background-size:cover; 
+	height:300px;
+	width:1519px;
+	position:absolute;
+	animation-name:slide;
+	animation-duration:20s;
+	animation-delay:0s;
+	animation-iteration-count:infinite;
+}
+@keyframes slide{
+	0%{background-image:url("books.jpg");
+	   background-size:cover;	 
+	   }
+
+	25%{background-image:url("toys.jpeg");
+	   background-size:cover;	 
+	   }
+	50%{background-image:url("beauty.jpeg");
+	    background-size:cover;	 
+	   }
+	75%{background-image:url("kitchen.jpeg");
+	     background-size:cover;	 
+	   }
+	   100%{background-image:url("shoes.jpeg");
+	    background-size:cover;	 
+	   }
+}
+.shop-section{
+	display:flex;
+
+	flex-wrap:wrap;
+	margin-top:18.75rem;
+	justify-content:space-evenly;
+	background-color:#e2e7e6;
+	
+}
+.box{
+	height:300px;
+	width:23%;
+	/*border:2px solid black;*/
+	background-color:white;
+	padding:20px 0px 15px;
+	margin-top:15px;
+	margin-bottom:10px;
+}
+
+.box-img{
+	
+	height:240px;
+	 background-size:cover;
+	 background-repeat:no-repeat;
+	 margin-top:10px;
+	 margin-bottom:10px;
+	 
+	
+}
+.box-content{
+	margin-left:1rem;
+	margin-right:1rem;
+}
+.foot1{
+	background-color:#37475a;
+    color:white;
+	height:50px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	font-size:0.85rem;
+}
+.back{
+	color:white;
+	text-decoration:non;
+}
+.foot-panel2{
+	background-color:#222f3d;
+	color:white;
+	height:300px;
+	display:flex;
+	justify-content:space-evenly;
+	
+}
+ul a{
+	display:block;
+	color:dddddd;
+}
+ul{
+	margin:15px;
+}
+.logo{
+	color:white;
+	display:flex;
+	
+}
+.foot-panel3{
+	background-color:#222f3d;
+	border-top:0.5px solid #dddddd;
+	display:flex;
+}
+.contect{
+	display:flex;
+	align-items:center;
+	color:white;
+	margin-left:61rem;
+}
+.midea{
+	display:flex;
+	align-items:center;
+	margin-left:3rem;
+	color:#dddddd;
+	font-size:1.2rem;
+}
+.social{
+	display:flex;
+	align-items:center;
+	color:white;
+}
+
+.logo{
+	display:flex;
+}
+.fa-brands{
+	margin-left:1px;
+	margin-left:34px;
+}
+a{
+	margin-top:10px;
+}
+</style>
+<body>
+<header>
+
+<div class="navbar">
+<div class="icon1 border">
+<i class="fa-solid fa-bars"></i>
+</div>
+<h3>kira</h3>
+
+ <div class="nav-search">
+ <input placeholder="Search kira..."class="search-input">
+ <div class="icon2">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ </div>
+ </div>
+
+<div class="icon3 border">
+<i class="fa-solid fa-cart-shopping"></i>
+</div>
+
+<a href="iconstyle4.html">
+<div class="icon4 border">
+<i class="fa-solid fa-user"></i></a>
+</div>
+</a>
+</div>
+<div class="chose">
+<a href="saree.html"><p> Women clothing</p></a>
+<a href="men.html"><p>Men clothing</p></a>
+<a href="boysdress.html"><p>kid clothing</p></a>
+<a href="beautey.html"><p>beauty wellness & more</p></a>
+<a href=""><p>kichen & appliances</p></a>
+<a href=""><p>toys & stationery</p></a>
+</div>
+<div class="slider">
+</div>
+<div class="shop-section">
+<div class="box1 box">
+<div class="box-content">
+<h2>men shirt's</h2>
+ <a href="menshirts.html"><div class="box-img" style="background-image:url('menshirt2.jpeg');"></div></a>
+<p>see more</p>
+</div>
+</div>
+<div class="box2 box">
+<div class="box-content">
+<h2>boys dresses</h2>
+<a href="boysdress.html"><div class="box-img" style="background-image:url('boys.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box3 box">
+<div class="box-content">
+<h2>girls dresses</h2>
+<a href="girlsdress.html"><div class="box-img" style="background-image:url('girls.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box4 box">
+<div class="box-content">
+<h2>kurta pazama</h2>
+<a href="kurtapazama.html"><div class="box-img" style="background-image:url('kurtapazama.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box5 box">
+<div class="box-content">
+<h2>beauty product</h2>
+<a href="beautey.html"><div class="box-img" style="background-image:url('beautyproduct.jpeg');"></div></a>
+<p>see more</p>
+</div>
+</div>
+
+<div class="box6 box">
+<div class="box-content">
+<h2>sarees</h2>
+<a href="saree.html"><div class="box-img" style="background-image:url('Womensaree10.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box7 box">
+<div class="box-content">
+<h2>women dresses</h2>
+<a href="womendrs.html"><div class="box-img" style="background-image:url('womencloth1.jpg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box8 box">
+<div class="box-content">
+<h2>shoes</h2>
+<a href="shoes.html"><div class="box-img" style="background-image:url(shoes2.jpeg);"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box9 box">
+<div class="box-content">
+<h2>Smart Watches</h2>
+<a href="whatch.html"><div class="box-img" style="background-image:url('watch.jpeg');"></div></a>
+<p>see more</p>
+</div>
+</div>
+
+<div class="box10 box">
+<div class="box-content">
+<h2>Smart Phone's</h2>
+<a href="phone.html"><div class="box-img" style="background-image:url('phone.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box11 box">
+<div class="box-content">
+<h2>Jeans</h2>
+<a href="jeans.html"><div class="box-img" style="background-image:url(jeans.jpeg);"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box12 box">
+<div class="box-content">
+<h2>Buds</h2>
+<a href=""><div class="box-img" style="background-image:url('buds.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box13 box">
+<div class="box-content">
+<h2>Books</h2>
+<a href="kurtapazama.html"><div class="box-img" style="background-image:url('book.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box14 box">
+<div class="box-content">
+<h2>Electronic items</h2>
+<a href="beautey.html"><div class="box-img" style="background-image:url('electroinc.jpeg');"></div></a>
+<p>see more</p>
+</div>
+</div>
+
+<div class="box15 box">
+<div class="box-content">
+<h2>toys</h2>
+<a href="saree.html"><div class="box-img" style="background-image:url('toyss.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+<div class="box16 box">
+<div class="box-content">
+<h2>kichen items</h2>
+<a href="kitchen.html"><div class="box-img" style="background-image:url('kitchen1.jpeg');"></div></a>
+<p>see more</p>
+</div></div>
+
+</div>
+
+</header>
+<footer>
+
+<div class="foot-panel2">
+<ul>
+<p>get to know us</p>
+<a>Careers</a>
+<a>Blog</a>
+<a>About Kira</a>
+<a>Investor Relations</a>
+<a>Amazon Devices</a>
+<a>Amazon Scienc</a>
+</ul>
+
+<ul>
+<p>Connect with Us</p>
+<a>Facebook</a>
+<a>Twitter</a>
+<a>Instagram</a>
+</ul>
+
+<ul>
+<p>Make Money with Us<p>
+<a>Sell on Kira</a>
+<a>Sell under Amazon Accelerator</a>
+<a>rotect and Build Your Brand</a>
+<a>mazon Global Selling</a>
+<a>upply to Kira</a>
+<a>ecome an Affiliate</a>
+<a>ulfilment by Kira</a>
+<a>dvertise Your Products</a>
+<a>mazon Pay on Merchants</a>
+</ul>
+
+<ul>
+<p>Let Us Help You</p>
+<a>Your Account</a>
+<a>Returns Centre</a>
+<a>Recalls and Product Safety Alerts</a>
+<a>100% Purchase Protection</a>
+<a>Kira App Download</a>
+<a>Help</a>
+</ul>
+
+</div>
+<div class="foot-panel3">
+<div class="logo">
+<h3>kira</h3>
+</div>
+<div class="contect">
+contect no. 9152780XXX
+</div>
+<div class="midea">
+social
+</div>
+<div class="social">
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-youtube"></i>
+</div>
+</div>
+<div class="foot1">
+<a class="back"href="">back to top</a>
+</div>
+</footer>
+</body>
+</html>
+
